@@ -3,6 +3,6 @@ delphiで請求書PDFファイルをGemini API(AI-OCR)に送信してTSV形式�
 
 Delphi 13 Community Edition を使用しています。
 
-https://mam-mam.net/delphi/vcl_gemini-invoide-ai-ocr.html
+https://mam-mam.net/delphi/vcl_gemini-invoice-ai-ocr.html
 を参照
 
